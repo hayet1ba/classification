@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables files
+.env
+.env.*
+
+# Models and checkpoints
+models/
+*.keras
+*.h5
+*.pth
+*.ckpt
+
+# Raw datasets (keep spectrogram image folders, ignore large CSVs)
+data/dataset_*.csv
+src/data/dataset_*.csv
+data - Copie/
+
+# If you keep archives locally
+*.zip
+*.tar.gz
+*.tgz
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Git LFS note: use `git lfs track` to add large files instead of committing directly
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+models/*.keras
+models/*.h5
+models/*.weights.h5
+models/*.json
+artifacts/
